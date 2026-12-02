@@ -26,7 +26,7 @@ print(0 and "world")  # => 0        (el primer falsy)
 
 # or devuelve el primer truthy o el último operando
 print("hello" or "world")  # => "hello"  (el primer truthy)
-print("" or "world")  # => "world"  (el primer truthy)
+print("" or "world")  # => "world"  (el primer truthy, que también es el último)
 print("" or 0)  # => 0        (los dos falsy — el último)
 ```
 

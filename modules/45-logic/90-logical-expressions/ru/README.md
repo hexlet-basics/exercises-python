@@ -23,7 +23,7 @@ print(0 and "world")  # => 0        (первый falsy)
 
 # or возвращает первый truthy или последний операнд
 print("hello" or "world")  # => "hello"  (первый truthy)
-print("" or "world")  # => "world"  (первый truthy)
+print("" or "world")  # => "world"  (первый truthy, он же последний)
 print("" or 0)  # => 0        (оба falsy — последний)
 ```
 

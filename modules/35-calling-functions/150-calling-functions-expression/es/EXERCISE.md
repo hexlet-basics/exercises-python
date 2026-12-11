@@ -5,4 +5,4 @@ First: H
 Last: !
 ```
 
-Intenta crear una sola variable en la que se escriba de inmediato el texto necesario antes de mostrarlo en pantalla. En esta lección practicamos armar una expresión compuesta.
+Reúne todo el texto necesario en una sola variable nueva y muéstrala en pantalla. No hace falta crear otras variables además de ella y `text`. En esta lección practicamos armar una expresión compuesta.

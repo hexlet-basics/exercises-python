@@ -79,5 +79,5 @@ Hoy UTF-8 es el estándar por defecto en internet, en Python, en Linux, en las b
 ## ¿Para qué necesita saber esto un programador?
 
 - Trabajarás con texto, y los errores de codificación siguen ocurriendo, especialmente al leer archivos, procesar datos e interactuar con API y bases de datos.
-- Python usa UTF-8 por defecto, pero a veces hay que indicar la codificación de forma explícita al leer archivos, por ejemplo `open('file.txt', encoding='utf-8')`.
+- La codificación con la que `open()` lee un archivo por defecto depende de la versión de Python y de la configuración del sistema. Por eso conviene indicarla de forma explícita, por ejemplo `open('file.txt', encoding='utf-8')`.
 - Hay que saber diagnosticar los problemas. Por ejemplo, si ves «caracteres raros», eso es casi con seguridad un error de codificación.

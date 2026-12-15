@@ -5,6 +5,8 @@ The function takes two parameters:
 1. The string that has to be cut
 2. The number of characters to keep
 
+The checker calls the function itself, so don't call `truncate()` inside the function. Such a call starts the function again, and it keeps calling itself until the program fails with an error.
+
 An example of how the function you write should behave:
 
 ```python

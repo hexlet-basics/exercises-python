@@ -5,6 +5,8 @@ La función recibe dos parámetros:
 1. La cadena que hay que recortar
 2. La cantidad de caracteres que hay que dejar
 
+La función la llama el sistema de verificación, así que dentro de la propia función no se escribe la llamada a `truncate()`. Esa llamada vuelve a ejecutar la función, y esta se llama a sí misma sin fin hasta que el programa termina con un error.
+
 Un ejemplo de cómo debe funcionar la función que escribas:
 
 ```python

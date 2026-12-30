@@ -1,3 +1,6 @@
 ---
 name: Priority
-tips: []
+tips:
+  - >
+    Division is performed before addition. Without parentheses, only the cost of
+    the drinks is divided by 5.

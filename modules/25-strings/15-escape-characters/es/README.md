@@ -77,7 +77,7 @@ También puedes insertar `\n` en cualquier parte de la cadena: antes, después o
 
 ```python
 print("First line")
-print("\n")  # Simplemente una línea vacía
+print("\n")  # dos saltos de línea: el propio \n y el que añade print
 print("Second line")
 ```
 
@@ -86,8 +86,11 @@ El resultado será este.
 ```text
 First line
 
+
 Second line
 ```
+
+Han quedado dos líneas vacías. `print()` ya termina la salida con un salto de línea, y el `\n` dentro de la cadena añade el segundo. Si necesitas exactamente una línea vacía, basta con llamar a `print()` sin argumentos.
 
 ## Cómo mostrar el propio carácter \n
 
